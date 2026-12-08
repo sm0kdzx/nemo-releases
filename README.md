@@ -12,7 +12,11 @@ Release files for the project. Binaries only; no source code is kept here.
 | `nemo-wallet` | wallet |
 | `nemo-bridge` | bridge worker |
 | `nemo-checker` | automatic checker signer |
-| `SHA256SUMS` | sha256 of the six binaries |
+| `nemo-proof` | proof page server |
+| `nemo-watch` | bridge deposit watcher |
+| `nemo-api` | bridge API |
+| `nemo-pool` | mining pool |
+| `SHA256SUMS` | sha256 of the ten binaries |
 | `SHA256SUMS.sig` | SSH signature of `SHA256SUMS` |
 | `allowed_signers` | the public key that signs releases |
 | `MANIFEST` | toolchain and package versions used for the build |
@@ -30,7 +34,7 @@ ssh-keygen -Y verify -f allowed_signers -I luis -n nemo-release \
 sha256sum -c SHA256SUMS
 ```
 
-The first command must print `Good "nemo-release" signature for luis`. The second must report `OK` for all six files.
+The first command must print `Good "nemo-release" signature for luis`. The second must report `OK` for all ten files.
 
 Signer: Luis. Key fingerprint:
 
